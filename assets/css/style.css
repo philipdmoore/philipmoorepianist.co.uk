@@ -983,7 +983,6 @@ main .featured-reviews {padding:0 0 1.5rem;margin:0}
 .featured-reviews .review.featured:last-child {margin-bottom:0}
 .press-links {display:flex;justify-content:center;gap:1.8rem;flex-wrap:wrap;padding:1rem 0;margin-bottom:2rem;border-bottom:1px solid var(--color-border)}
 .press-links a {font-size:.95rem}
-#concerts,#recordings {scroll-margin-top:2rem}
 
 .film-list h2 {font-size:var(--type-scale-3);border-bottom:1px solid var(--color-border);padding-bottom:.65rem}
 .film-list .video-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -994,7 +993,12 @@ main .featured-reviews {padding:0 0 1.5rem;margin:0}
 .film-credit {font-size:.85rem;color:var(--color-text-light)}
 .press-links.album-links {gap:.5rem 1.25rem;padding-top:0;margin-bottom:0}
 .album-links + .recordings-catalogue,.album-links + .recordings-catalogue .recording-section:first-child {margin-top:1.75rem}
-.recording-section h2 {scroll-margin-top:2rem}
+/* Reserve both header paddings, the title/menu row and breathing room. */
+.recording-section h2[id], .reviews-subcategory[id] {
+  --section-offset: calc(50 / var(--viewport-basis) * 100vw + 3.25rem);
+  scroll-snap-margin-top: var(--section-offset);
+  scroll-margin-top: var(--section-offset);
+}
 @media(max-width:680px){.film-list .video-grid {grid-template-columns:1fr}}
 
 .site-nav a {padding:0 1vw;white-space:nowrap}
