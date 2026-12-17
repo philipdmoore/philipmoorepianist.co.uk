@@ -1,92 +1,51 @@
 ---
 layout: default
 ---
-
 <div class="hero-banner">
-  <img src="{{ '/assets/images/hebrides-ensemble-banner.jpg' | relative_url }}" alt="Hebrides Ensemble">
+  <img src="/assets/images/hebrides-ensemble-banner.jpg" width="1200" height="357" alt="Hebrides Ensemble">
 </div>
-
-{{ content }}
 
 <!-- Featured quotes -->
 <div class="featured-reviews">
-{% assign featured = "Croydon Advertiser,The Sunday Times,London Evening Standard,Gramophone" | split: "," %}
-{% for source_name in featured %}
-  {% for review in site.data.reviews.concert_duo %}
-    {% if review.source == source_name %}
-<div class="review featured">
-  <div class="review-quote">{{ review.quote }}</div>
-  <div class="review-source">{{ review.source }}</div>
+<div class="review featured"><div class="review-quote">Philip Moore is a pianist of real fortitude.</div><div class="review-source">The Guardian</div></div>
+<div class="review featured"><div class="review-quote">Moore's solo account of Debussy's Berceuse Héroïque was luminously moving.</div><div class="review-source">The Scotsman</div></div>
+<div class="review featured"><div class="review-quote">Philip Moore's own highly effective version of The Firebird is in my view worth the price of this disc alone.</div><div class="review-source">International Piano</div></div>
 </div>
-    {% break %}
-    {% endif %}
-  {% endfor %}
-  {% for review in site.data.reviews.concert_solo %}
-    {% if review.source == source_name %}
-<div class="review featured">
-  <div class="review-quote">{{ review.quote }}</div>
-  <div class="review-source">{{ review.source }}</div>
-</div>
-    {% break %}
-    {% endif %}
-  {% endfor %}
-  {% for album in site.data.reviews.recording_duo %}
-    {% for review in album.reviews %}
-      {% if review.source == source_name %}
-<div class="review featured">
-  <div class="review-quote">{{ review.quote }}</div>
-  <div class="review-source">{{ review.source }}</div>
-</div>
-      {% break %}
-      {% endif %}
-    {% endfor %}
-  {% endfor %}
-{% endfor %}
-</div>
-
-<h2>Concert Reviews</h2>
-
-<h3 class="reviews-subcategory">Solo / Chamber</h3>
-<div class="reviews-section">
-{% for review in site.data.reviews.concert_solo %}
-<div class="review">
-  <div class="review-source">{{ review.source }}</div>
-  <div class="review-quote">{{ review.quote }}</div>
-</div>
-{% endfor %}
-</div>
-
-<h3 class="reviews-subcategory">Piano Duo</h3>
-<div class="reviews-section">
-{% for review in site.data.reviews.concert_duo %}
-<div class="review">
-  <div class="review-source">{{ review.source }}</div>
-  <div class="review-quote">{{ review.quote }}</div>
-</div>
-{% endfor %}
-</div>
-
-<h2>Recording Reviews</h2>
-
-<h3 class="reviews-subcategory">Solo / Chamber</h3>
-<div class="reviews-section">
-{% for review in site.data.reviews.recording_solo %}
-<div class="review">
-  <div class="review-source">{{ review.source }}</div>
-  <div class="review-quote">{{ review.quote }}</div>
-</div>
-{% endfor %}
-</div>
-
-<h3 class="reviews-subcategory">Piano Duo</h3>
-<div class="reviews-section">
-{% for album in site.data.reviews.recording_duo %}
-<p><strong>{{ album.album }}</strong></p>
-{% for review in album.reviews %}
-<div class="review">
-  <div class="review-source">{{ review.source }}</div>
-  <div class="review-quote">{{ review.quote }}</div>
-</div>
-{% endfor %}
-{% endfor %}
-</div>
+<nav class="press-links" aria-label="Concert reviews"><a href="#solo">Solo / Chamber</a><a href="#duo">Piano Duo</a></nav><h2 class="reviews-subcategory" id="solo">Solo / Chamber</h2><div class="reviews-section"><div class="review">
+  <div class="review-source">The Scotsman</div>
+  <div class="review-quote">★★★★★ Giving a beautifully precise yet poetic realisation of an intensely complex score [of Crumb's Makrokosmos III] were pianists Elizabeth Burley and Philip Moore. At times almost trance-like in its hypnotic power, it was completely absorbing in its impact.</div>
+</div><div class="review">
+  <div class="review-source">Manchester Evening News</div>
+  <div class="review-quote">A hugely virtuosic performance was presented with skills that you would hardly believe possible. Moore's lively and clear approach to the pianism was balanced by his ability to linger dreamily over the rich romantic phrases too. In the final pages he dared all – and won.</div>
+</div><div class="review">
+  <div class="review-source">The Herald</div>
+  <div class="review-quote">★★★★★ [Beamish's transcription of La Mer] needs great players. And by Jove did it have them in violinist James Clark, pianist Philip Moore and cellist Will Conway.</div>
+</div><div class="review">
+  <div class="review-source">Stratford Herald</div>
+  <div class="review-quote">His sense of poetry in this solo recital was a delight. He has the ideal sensitivity for the Romantic period, and is able, at exactly the right moment, to pull back on the most tender melodies, to moving effect. The Rachmaninov Preludes were played with tremendous vigour, style and flourish.</div></div><div class="review">
+  <div class="review-source">The Times</div>
+  <div class="review-quote">There was music to grab you by the lapels in the Philharmonia's Schnittke concert. A piano crunch and throbbing string chords led us into his last Concerto Grosso. Martyn Brabbins conducted bouncy performances from James Clark (violin), Philip Moore (piano) and an ensemble game for anything.</div>
+</div><div class="review">
+  <div class="review-source">The Guardian</div>
+  <div class="review-quote">[Reich's Quartet] was played with an unassuming virtuosity and a well-nigh faultless sense of ensemble. [Sextet] demands immense reserves of stamina and concentration on the part of their players, challenges superbly met in performances at once hypnotic and thrilling.</div>
+</div><div class="review">
+  <div class="review-source">London Evening Standard</div>
+  <div class="review-quote">They played it as if it was a matter of life and death.</div>
+</div></div><h2 class="reviews-subcategory" id="duo">Piano Duo</h2><div class="reviews-section"><div class="review">
+  <div class="review-source">Evening Standard</div>
+  <div class="review-quote">They filled the Wigmore Hall with cheering fans. Their Schubert was a thing of beauty. They played the Variations on an Original Theme D813 with skill and variety, his Fantasie in F minor D940 with profound understanding of its angry power, and won an audience chuckle with the subtlety of their touch in Rawsthorne's The Creel.</div>
+</div><div class="review">
+  <div class="review-source">The Telegraph · Mozart, Concerto for Two Pianos in E flat</div>
+  <div class="review-quote">Each was consummately fluent in passagework that is far trickier than it sounds, and each hit the happy mean between flexibility and continuity in phrasing, while together they relished the grace and wit of Mozart's exchanges.</div>
+</div><div class="review">
+  <div class="review-source">Music Web</div>
+  <div class="review-quote">There was an abundance of shading and I was especially impressed with the tone colour employed by Moore in the second subject of the first movement of Symphonic Dances; it was warm and fluid, with such an easy feel and restrained use of rubato.</div></div><div class="review">
+  <div class="review-source">International Piano</div>
+  <div class="review-quote">Simon Crawford-Phillips and Philip Moore were closely attuned, with a shared blend of cool intellectualism and poetry. A mesmerising arrangement of Debussy's Prélude à l'après-midi d'un faune was played with limpid touch and sensuous beauty, Lutoslawski's Paganini Variations with wit and bravura.</div>
+</div><div class="review">
+  <div class="review-source">The Guardian</div>
+  <div class="review-quote">Inquisitive joy shaped a lunchtime concert by the piano duo Simon Crawford-Phillips and Philip Moore. After Ravel's arrangement of Debussy's Prélude à l'après-midi d'un faune, at once stark and languorous, they brought gleam and definition to Mozart's Andante with Variations, K501 and Sonata in F major, K497. As a finale they chose Stravinsky's Firebird, in Moore's virtuosic arrangement of the suite: fingers, hands and arms locked in a complex ballet of their own.</div>
+</div><div class="review">
+  <div class="review-source">Musical Opinion</div>
+  <div class="review-quote">A stimulating programme enhanced by their clarity of approach and perceptive readings. Schubert's F minor Fantasie was infused with intensity. Ravel's La Valse was a real tour de force with lucidity and momentum. The rumbling bass at the start, the brightly etched waltz theme, and glissandi which erupted with frothy colour in the apotheosic conclusion, were all vividly projected. Absolutely breathtaking.</div>
+</div></div>

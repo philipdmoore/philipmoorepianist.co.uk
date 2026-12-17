@@ -1,4 +1,5 @@
 ---
+description: "Philip Moore and Simon Crawford-Phillips, piano duo. Discover their partnership, watch performances and find booking details."
 layout: default
 title: Piano Duo
 permalink: /piano-duo/

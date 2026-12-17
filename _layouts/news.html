@@ -3,24 +3,30 @@ layout: default
 ---
 
 <div class="hero-banner">
-  <img src="{{ '/assets/images/hebrides-jen-owens-54-banner.jpg' | relative_url }}" alt="Hebrides Ensemble">
+  <img src="{{ '/assets/images/hebrides-jen-owens-54-banner.jpg' | relative_url }}" {% include size.html image="hebrides-jen-owens-54-banner.jpg" %} alt="Hebrides Ensemble">
 </div>
 
-{{ content }}
 
 <div class="news-grid">
 {% for entry in site.data.news %}
-{% if entry.type == 'spotify' %}
+{% if entry.type == 'petrushka' %}
+<div class="news-entry"><a class="petrushka" href="https://www.youtube.com/watch?v=EsdyI9cvdoo"><img src="/assets/images/news/petrushka-2022.jpg" width="1280" height="720" loading="lazy" alt="Watch Petrushka at LSO St Luke’s"></a><div class="caption">{{ content }}<p class="news-meta">January 2022</p></div></div>
+{% elsif entry.type == 'clip' %}
+<div class="news-entry">
+  <video controlslist="nodownload" class="rehearsal" controls playsinline preload="metadata" aria-label="{{ entry.label | escape }}" src="{{ '/assets/clips/' | append: entry.file | relative_url }}"></video>
+  <div class="caption">{{ entry.caption | markdownify }}<p class="news-meta">{{ entry.date }}</p></div>
+</div>
+{% elsif entry.type == 'spotify' %}
 <div class="news-entry">
   <div class="spotify-embed">
-    <iframe style="border-radius: 12px" src="https://open.spotify.com/embed/{{ entry.spotify_id }}{% if entry.spotify_id contains '?' %}&{% else %}?{% endif %}utm_source=oembed" width="100%" height="{{ entry.height | default: 152 }}" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe title="Spotify player" style="border-radius: 12px" src="https://open.spotify.com/embed/{{ entry.spotify_id }}{% if entry.spotify_id contains '?' %}&{% else %}?{% endif %}utm_source=oembed" width="100%" height="{{ entry.height | default: 152 }}" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
   </div>
 </div>
 
 {% elsif entry.type == 'youtube' %}
 <div class="news-entry">
   <div class="video-embed">
-    <iframe src="https://www.youtube.com/embed/{{ entry.youtube_id }}{% if entry.start %}?start={{ entry.start }}{% endif %}" title="{{ entry.caption | default: 'Video' }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe loading="lazy" src="https://www.youtube.com/embed/{{ entry.youtube_id }}{% if entry.start %}?start={{ entry.start }}{% endif %}" title="{{ entry.caption | default: 'Video' }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
   {% if entry.caption %}<div class="caption">{{ entry.caption }}</div>{% endif %}
 </div>
@@ -29,7 +35,7 @@ layout: default
 <div class="news-entry">
   <div class="image-pair">
     {% for img in entry.images %}
-    <img src="{{ '/assets/images/' | append: img | relative_url }}" alt="" class="news-lightbox-image" tabindex="0">
+    <img src="{{ '/assets/images/' | append: img | relative_url }}" {% include size.html image=img %} loading="lazy" decoding="async" role="button" aria-haspopup="dialog" alt="Enlarge photograph {{ forloop.index }} — {{ entry.caption | default: entry.date | default: 'News' | markdownify | strip_html | strip | escape }}" class="news-lightbox-image" tabindex="0">
     {% endfor %}
   </div>
   {% if entry.caption or entry.date %}
@@ -44,7 +50,7 @@ layout: default
 <div class="news-entry">
   {% for item in entry.items %}
   <div class="image-stack-item">
-    <img src="{{ '/assets/images/' | append: item.image | relative_url }}" alt="" class="news-lightbox-image" tabindex="0">
+    <img src="{{ '/assets/images/' | append: item.image | relative_url }}" {% include size.html image=item.image %} loading="lazy" decoding="async" role="button" aria-haspopup="dialog" alt="Enlarge photograph {{ forloop.index }} — {{ item.caption | default: entry.date | default: 'News' | markdownify | strip_html | strip | escape }}" class="news-lightbox-image" tabindex="0">
     {% if item.caption or item.date %}
     <div class="caption">
       {% if item.caption %}{{ item.caption | markdownify }}{% endif %}
@@ -56,8 +62,8 @@ layout: default
 </div>
 
 {% else %}
-<div class="news-entry{% if entry.layout == 'wide' %} news-entry-wide{% endif %}">
-  <img src="{{ '/assets/images/' | append: entry.image | relative_url }}" alt="" class="news-lightbox-image" tabindex="0">
+<div class="news-entry">
+  <img src="{{ '/assets/images/' | append: entry.image | relative_url }}" {% include size.html image=entry.image %} loading="lazy" decoding="async" role="button" aria-haspopup="dialog" alt="Enlarge photograph {{ forloop.index }} — {{ entry.caption | default: entry.date | default: 'News' | markdownify | strip_html | strip | escape }}" class="news-lightbox-image" tabindex="0">
   <div class="caption">
     {% if entry.caption %}{{ entry.caption | markdownify }}{% endif %}
     {% if entry.location %}<p class="news-meta">{{ entry.location }}</p>{% endif %}
@@ -69,12 +75,12 @@ layout: default
     {% for media in entry.media %}
     {% if media.type == 'spotify' %}
     <div class="news-media news-media-spotify">
-      <iframe style="border-radius: 12px" src="https://open.spotify.com/embed/{{ media.spotify_id }}{% if media.spotify_id contains '?' %}&{% else %}?{% endif %}utm_source=oembed" width="100%" height="{{ media.height | default: 152 }}" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      <iframe title="Spotify player" style="border-radius: 12px" src="https://open.spotify.com/embed/{{ media.spotify_id }}{% if media.spotify_id contains '?' %}&{% else %}?{% endif %}utm_source=oembed" width="100%" height="{{ media.height | default: 152 }}" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
     </div>
     {% elsif media.type == 'youtube' %}
     <div class="news-media">
       <div class="video-embed">
-        <iframe src="https://www.youtube.com/embed/{{ media.youtube_id }}{% if media.start %}?start={{ media.start }}{% endif %}" title="{{ media.caption | default: 'Video' }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <a class="yt-preview" href="https://www.youtube.com/watch?v={{ media.youtube_id }}{% if media.start %}&amp;t={{ media.start }}s{% endif %}" target="_blank" rel="noopener" aria-label="Watch {{ media.title | default: media.caption | escape }} on YouTube"><img loading="lazy" src="https://img.youtube.com/vi/{{ media.youtube_id }}/hqdefault.jpg" alt=""><span>▶ Watch on YouTube</span></a>
       </div>
       {% if media.caption %}<div class="media-caption">{{ media.caption | markdownify }}</div>{% endif %}
     </div>

@@ -1,5 +1,28 @@
+- type: image_pair
+  images:
+    - news/huddersfield-hall-2026.jpg
+    - news/huddersfield-pianos-2026.jpg
+  caption: "Up on stage, setting up for Steve Reich’s *Four Organs*. Down on the floor, Morton Feldman’s *Five Pianos*. It’s a rare treat to play the Feldman, and sharing it with Siwan Rhys, George Barton, Joseph Havlat and Jake Brown made this truly special."
+  date: "Huddersfield Town Hall · Huddersfield Contemporary Music Festival · November 2026"
+
+- type: clip
+  file: reich.mp4
+  label: "Steve Reich, Music for 18 Musicians — Colin Currie Group rehearsal"
+  caption: "An extraordinary week at The Glasshouse in Gateshead with the Colin Currie Group, celebrating Steve Reich’s 90th birthday. Here we are rehearsing *Music for 18 Musicians*. The week also included collaborations with Royal Northern Sinfonia and the BBC Scottish Symphony Orchestra. [Watch the whole concert on YouTube](https://www.youtube.com/watch?v=qWvf9JLBoq4)."
+  date: "October 2026"
+
+- image: news/mikkeli-2026.jpg
+  caption: "All these years in white tie and finally, to the great amusement of my colleagues, a piano to match."
+  location: "Mikkeli, Finland"
+  date: "August 2026"
+
+- image: news/grafenegg-2026.jpg
+  caption: "A proper keyboard section! Happy times with Zeynep Özsuca Rattle and Iain Clarke."
+  location: "Grafenegg, Austria"
+  date: "August 2026"
+
 - image: news/coe-bartok-bologna-2026.jpg
-  caption: "Section photo with incredible colleagues Siwan Rhys and Anaëlle Tourret, playing Bartók Music for Strings, Percussion and Celeste (COE/Rattle)."
+  caption: "Alongside awesomely-talented colleagues Siwan Rhys and Anaëlle Tourret, playing Bartók Music for Strings, Percussion and Celeste (COE/Rattle)."
   location: "Bologna"
   date: "April 2026"
 
@@ -26,14 +49,15 @@
   caption: "The incredible Haydnsaal at Schloss Esterházy in Eisenstadt, Austria. First concert of COE tour."
   date: "June 2024"
 
+- type: clip
+  file: berio.mp4
+  label: "Luciano Berio, Sinfonia — BBC Symphony Orchestra rehearsal"
+  caption: "A little of the glorious mayhem of Berio’s *Sinfonia*. In rehearsal with the BBC Symphony Orchestra and Martyn Brabbins."
+  date: "London · May 2024"
+
 - image: news/IMG_4004.jpg
   caption: "La Défense Arena Paris, with RPO and Joe Hisaishi. Two sell-out crowds (capacity 22,000). Quite a blast!"
   date: "April 2024"
-
-- image: news/IMG_3529.jpg
-  caption: "The most luminous, heavenly-sounding celeste I've played – sheer joy! On tour with COE."
-  location: "Kronberg"
-  date: "September 2023"
 
 - image: news/608865ba.jpg
   caption: "With Simon Crawford-Phillips and producer Jens Braun at the end of a 4-hands recording project of Schubert masterpieces and Bach-Kurtág transcriptions."
@@ -41,18 +65,13 @@
   date: "September 2023"
 
 - image: news/IMG_3406.jpg
-  caption: "Team keyboard (the typing pool) for Turangalîla with LSO at EIF and on tour. I’ve never forgotten the impact of hearing this extraordinary piece live at the Free Trade Hall as an 11-year-old schoolboy: those sounds from another universe! Is there a greater expression of joy in all music? Backstage at Usher Hall with Cynthia Millar, Peter Donohoe, Liz Burley."
+  caption: "Team keyboard (the typing pool) for Turangalîla with LSO at EIF and on tour. I’ve never forgotten the impact of hearing this extraordinary piece live at the Free Trade Hall as an 11-year-old schoolboy. Is there a greater expression of joy in all music? Backstage at Usher Hall with Cynthia Millar, Peter Donohoe, Liz Burley."
   date: "August 2023"
 
 - image: news/IMG_3261.jpg
   caption: "First time playing with Sinfonia of London and very happy to be here!"
   location: "Snape Maltings Concert Hall"
   date: "June 2023"
-
-- image: news/IMG_3190.jpg
-  caption: "Film cameras at the Roundhouse Chalk Farm and a London orchestra in attendance... that's all I'm allowed to say for now."
-  date: "June 2023"
-  update: "Update August 2023: [now I can reveal](https://youtu.be/qZ9DaB7xRZs)"
 
 - type: image_stack
   items:
@@ -107,6 +126,12 @@
 - image: news/IMG_1844.jpg
   caption: "A sunny morning stroll in Santa Barbara with Catherine Edwards during LSO California tour."
   date: "March 2022"
+
+- type: petrushka
+
+- image: news/IMG_1524.jpg
+  caption: "Reich Sextet at Elbphilharmonie with Colin Currie Group."
+  date: "October 2021"
 
 - image: news/IMG_0325.jpg
   caption: "Singapore with London Sinfonietta."
@@ -165,7 +190,7 @@
   date: "May 2016"
 
 - image: news/IMG_1704.jpg
-  caption: "CCG and Steve Reich at Helsingin Musiikkitalo Finland."
+  caption: "CCG and Steve Reich at Helsingin Musiikkitalo, Finland."
   date: "August 2015"
 
 - type: image_pair
@@ -187,8 +212,3 @@
 - image: news/07062008165.jpg
   caption: "Sultry Central Park NY with Huw Watkins, playing Stravinksy with Michael Clark Company."
   date: "June 2008"
-
-- image: news/IMG_1524.jpg
-  caption: "Reich Sextet at Elbphilharmonie with Colin Currie Group."
-  date: "October 2021"
-  layout: wide

@@ -1,4 +1,5 @@
 ---
+description: "Philip Moore, London-based pianist and Steinway Artist. Biography, chamber music, orchestral piano and two-piano performances with Simon Crawford-Phillips."
 layout: default
 title: Home
 banner_image: Z81A7621-banner.jpg
@@ -6,16 +7,20 @@ portrait_image: hebrides-jen-owens-50.jpg
 portrait_credit: "Photo: Jen Owens Images"
 ---
 
-**Philip Moore** is a musician whose work ranges from concerto and two-piano repertoire to chamber music, ensemble playing and orchestral piano.
+<p><strong>Philip Moore</strong> is a London-based pianist whose musical life encompasses concerto performances, piano duo, chamber music, ensemble playing and orchestral piano.</p>
 
-He studied at London's Royal Academy of Music with Hamish Milne, later receiving the Meaker Fellowship and becoming an Associate of the Academy. He is a Steinway Artist.
+<p>Collaboration has always been central to Philip’s work. His partnership with pianist Simon Crawford-Phillips, which began during their student days, has spanned more than three decades. Together they have won numerous international awards, including a Borletti-Buitoni Trust Fellowship, and given premières of works by Detlev Glanert, Anna Meredith and Steve Reich.</p>
 
-Much of Philip's musical life has been shaped by collaboration. His long-standing piano duo with Simon Crawford-Phillips has won international prizes and awards, including a Borletti-Buitoni Trust Fellowship, and has given major premieres by composers including Detlev Glanert, Anna Meredith and Steve Reich. Their performances of Reich's *Quartet*, with Colin Currie and Sam Walton, have taken them to Carnegie Hall, Tokyo Opera City, the Kölner Philharmonie, the Cité de la Musique in Paris and other major international venues. Their Nonesuch recording was named one of *The Guardian*'s Top 10 classical releases of 2018.
+<p>Philip is a member of the Colin Currie Group, which specialises in the music of Steve Reich. Performances of Reich’s <em>Quartet</em> with Simon Crawford-Phillips, Colin Currie and Sam Walton have taken him to Carnegie Hall, Tokyo Opera City, the Kölner Philharmonie and the Cité de la Musique in Paris. Their recording for Nonesuch was named one of <em>The Guardian</em>’s ten best classical releases of 2018.</p>
 
-Philip is a member of the Colin Currie Group and has performed and broadcast extensively throughout Europe, North America and Asia. He appears regularly with leading ensembles and orchestras, combining chamber music, contemporary repertoire and orchestral performance within a varied freelance career.
+<p>As an orchestral pianist, Philip works regularly with all the London symphony orchestras and with the Chamber Orchestra of Europe. He has performed and broadcast extensively throughout Europe, North America and Asia.</p>
 
-Originally from the Vale of Evesham and now based in London, Philip enjoys exploring cities and landscapes on foot between engagements. Away from the piano, he is a keen runner and skier, and is always on the lookout for good coffee and interesting wines.
+<p>He studied with Hamish Milne at the Royal Academy of Music, where he subsequently held the Meaker Fellowship. He is an Associate of the Academy and a Steinway Artist.</p>
 
-## Biographies
+<p>Originally from the Vale of Evesham, Philip is a keen runner and a happy, if occasional, skier. Between engagements he can often be found exploring unfamiliar cities and landscapes on foot, invariably in search of good coffee and interesting wines.</p>
 
-<a href="{{ '/assets/downloads/philip-moore-full-biography.docx' | relative_url }}" download>Full biography</a> &nbsp; <a href="{{ '/assets/downloads/philip-moore-short-biography.docx' | relative_url }}" download>Short biography</a>
+<div class="hands-frame"><img src="/assets/images/hands.jpg" width="921" height="2048" alt="Philip Moore’s hands at the piano, as seen on ORF ON"></div>
+
+<h2 id="biographies">Biographies</h2>
+
+<p><a href="/assets/downloads/philip-moore-full-biography.docx" download="">Full biography</a>   <a href="/assets/downloads/philip-moore-short-biography.docx" download="">Short biography</a></p>

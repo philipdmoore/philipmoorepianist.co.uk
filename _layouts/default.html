@@ -3,6 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if page.title == 'Home' %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Philip Moore","jobTitle":"Pianist","url":{{ site.url | jsonify }},"image":{{ '/assets/images/Z81A7621-banner.jpg' | absolute_url | jsonify }}}
+  </script>
+  {% endif %}
   <title>{% if page.title and page.title != "Home" %}{{ page.title }} — {% endif %}Philip Moore, Pianist</title>
   <meta name="description" content="{{ page.description | default: 'Philip Moore — pianist, chamber musician and Steinway Artist' }}">
   <meta property="og:title" content="{% if page.title and page.title != 'Home' %}{{ page.title }} — {% endif %}Philip Moore, Pianist">
@@ -18,11 +24,13 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   {% include header.html %}
-  <main>
+  <main id="main" tabindex="-1">
+    <h1 class="sr-only">{% if page.title != 'Home' %}{{ page.title }} — {% endif %}Philip Moore, Pianist</h1>
     {% if page.banner_image %}
     <div class="hero-banner">
-      <img src="{{ '/assets/images/' | append: page.banner_image | relative_url }}" alt="">
+      <img src="{{ '/assets/images/' | append: page.banner_image | relative_url }}" {% include size.html image=page.banner_image %} alt="{% if page.title == 'Home' %}Philip Moore{% endif %}">
     </div>
     {% endif %}
     {{ content }}
@@ -31,18 +39,19 @@
     <h4>{{ video.title }}</h4>
     <div class="video-section">
       <div class="video-embed">
-        <iframe src="https://www.youtube.com/embed/{{ video.youtube_id }}" title="{{ video.title }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <a class="yt-preview" href="https://www.youtube.com/watch?v={{ video.youtube_id }}{% if video.start %}&amp;t={{ video.start }}s{% endif %}" target="_blank" rel="noopener" aria-label="Watch {{ video.title | default: video.caption | escape }} on YouTube"><img loading="lazy" src="https://img.youtube.com/vi/{{ video.youtube_id }}/hqdefault.jpg" alt=""><span>▶ Watch on YouTube</span></a>
       </div>
     </div>
     {% endfor %}
     {% endif %}
     {% if page.portrait_image %}
-    <img src="{{ '/assets/images/' | append: page.portrait_image | relative_url }}" alt="" loading="lazy">
+    <img src="{{ '/assets/images/' | append: page.portrait_image | relative_url }}" {% include size.html image=page.portrait_image %} alt="Philip Moore" loading="lazy">
     {% if page.portrait_credit %}<span class="photo-credit">{{ page.portrait_credit }}</span>{% endif %}
     {% endif %}
     {% if page.bottom_image %}
-    <img src="{{ '/assets/images/' | append: page.bottom_image | relative_url }}" alt="" loading="lazy">
+    <img src="{{ '/assets/images/' | append: page.bottom_image | relative_url }}" {% include size.html image=page.bottom_image %} alt="" loading="lazy">
     {% endif %}
+    {% if page.title == 'Home' %}{% include contact.html %}{% endif %}
   </main>
   {% include footer.html %}
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
